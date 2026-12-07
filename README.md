@@ -2,6 +2,10 @@
 
 의료행정 분야를 배우며 배려와 책임감을 바탕으로 성장하는 강수정의 개인 포트폴리오입니다.
 
+## 포트폴리오 바로 보기
+- **배포된 대시보드:** https://sujeongportfolio.vercel.app/
+- **GitHub 저장소:** https://github.com/HSC-Class02/sujeong_portfolio
+
 ## 구성
 - 소개 및 관심 분야
 - 주요 강점
@@ -12,8 +16,8 @@
 ## 실행 방법
 별도 빌드 과정 없이 `index.html`을 브라우저에서 열면 확인할 수 있습니다.
 
-## GitHub Pages 배포
-저장소의 **Settings → Pages**에서 배포 소스를 **Deploy from a branch**로 설정하고, 브랜치를 **main**, 폴더를 **/(root)**로 선택한 뒤 저장하면 됩니다.
+## 배포
+이 저장소는 Vercel 프로젝트와 연결되어 있습니다. `main` 브랜치에 변경 사항을 커밋하면 Vercel에서 자동으로 새 배포가 진행됩니다.
 
 ## 기술
 - HTML
